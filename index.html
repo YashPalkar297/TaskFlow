@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow | Pricing Cards</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+       <div>TaskFlow.</div>
+       <p>Pricing</p>
+    </header>
+    <main>
+        <section>
+            <h1>Choose Your Plan</h1>
+            <p>Find the right plan for your workflow.</p>
+            <div class="billing-toggle">
+            <button type="button" id="monthly" class="active" aria-pressed="true">Monthly</button>
+            <button type="button" id="yearly" aria-pressed="false">Yearly</button>
+            </div>
+
+<div class="pricing-cards">
+
+    <article class="pricing-card">
+        
+        <h2>Starter</h2>
+        <p>Perfect for individuals getting started.</p>
+
+        <div class="price-container">
+            <h3 class="price"
+                data-monthly="Free"
+                data-yearly="Free">Free</h3>
+            <span class="unit">Forever</span>
+        </div>
+
+        <ul>
+            <li>Basic task management</li>
+            <li>1 workspace</li>
+            <li>Up to 50 tasks</li>
+            <li>Basic progress tracking</li>
+            <li>Personal dashboard</li>
+        </ul>
+
+        <button type="button">Get Started</button>
+    </article>
+
+    <article class="pricing-card popular">
+
+        <span class="plan-badge">Popular</span>
+
+        <h2>Pro</h2>
+        <p>For individuals who want more productivity.</p>
+
+        <div class="price-container">
+            <h3 class="price"
+                data-monthly="₹499"
+                data-yearly="₹4,790">₹499</h3>
+            <span class="unit">per month</span>
+        </div>
+
+        <ul>
+            <li>Unlimited tasks</li>
+            <li>Up to 5 workspaces</li>
+            <li>Advanced progress reports</li>
+            <li>Priority support</li>
+            <li>Task deadlines and reminders</li>
+        </ul>
+
+        <button type="button">Get Started</button>
+    </article>
+
+    <article class="pricing-card">
+
+        <span class="plan-badge">Best Value</span>
+
+        <h2>Team</h2>
+        <p>For teams working together.</p>
+
+        <div class="price-container">
+            <h3 class="price"
+                data-monthly="₹999"
+                data-yearly="₹9,590">₹999</h3>
+            <span class="unit">per month</span>
+        </div>
+
+        <ul>
+            <li>Everything in Pro</li>
+            <li>Unlimited workspaces</li>
+            <li>Team collaboration</li>
+            <li>Team performance analytics</li>
+            <li>Role-based access</li>
+        </ul>
+
+        <button type="button">Get Started</button>
+    </article>
+
+</div>
+
+        
+            
+     </section>
+    </main>
+</body>
+</html>
